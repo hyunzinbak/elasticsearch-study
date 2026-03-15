@@ -1,0 +1,9 @@
+spring:
+  elasticsearch:
+    uris: http://localhost:9200
+
+  logging:
+    level:
+      org.springframework.data.elasticsearch: debug
+      org.elasticsearch.client: trace
+      tracer: trace
